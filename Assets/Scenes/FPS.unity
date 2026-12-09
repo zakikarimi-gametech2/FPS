@@ -136849,6 +136849,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: c309a31e5f4054a089be7f256a3443df, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5e4594beee4bc234c8bc6b9c37c1756a, type: 2}
     - target: {fileID: 919132149155446097, guid: c309a31e5f4054a089be7f256a3443df, type: 3}
       propertyPath: m_Name
       value: GM-Cube (19)
@@ -152353,6 +152357,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 4281493663424334685, guid: 524f57280fc7f39458d96448beb53225, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5679692797727986673, guid: 524f57280fc7f39458d96448beb53225, type: 3}
       propertyPath: ammo
       value: 
@@ -152698,6 +152706,7 @@ SceneRoots:
   - {fileID: 2133430162}
   - {fileID: 498216196}
   - {fileID: 1478001175}
+  - {fileID: 2713976977216242366}
   - {fileID: 1986294509}
   - {fileID: 2044520558}
   - {fileID: 285298636}
@@ -152924,7 +152933,6 @@ SceneRoots:
   - {fileID: 97193012}
   - {fileID: 570295909}
   - {fileID: 151702292}
-  - {fileID: 2713976977216242366}
   - {fileID: 1397977507}
   - {fileID: 1948911457}
   - {fileID: 2094698688}
