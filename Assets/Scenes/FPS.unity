@@ -152294,7 +152294,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3181319560335103840, guid: 524f57280fc7f39458d96448beb53225, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3569277064538816049, guid: 524f57280fc7f39458d96448beb53225, type: 3}
       propertyPath: FPCamera
